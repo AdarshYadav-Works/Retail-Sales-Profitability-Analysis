@@ -71,7 +71,7 @@ Sales and profit are rounded as displayed on the dashboard.
 
 Six KPI cards summarize overall performance. Year, Region and Category slicers enable interactive exploration.
 
-![Executive Overview](03_Screenshots/01_Executive_Overview.png)
+![Executive Overview](Exceutive%20Overview.png)
 
 ### 2. Sales & Profit Analysis
 
@@ -84,13 +84,13 @@ Six KPI cards summarize overall performance. Year, Region and Category slicers e
 
 The report uses a dark navy theme with teal highlights and coral red for negative profits in the discount chart.
 
-![Sales and Profit Analysis](03_Screenshots/02_Sales_Profit_Analysis.png)
+![Sales Profit Analysis](Sales%20Profit%20Analysis.png)
 
 ### 3. Business Insights & Strategic Recommendations
 
 A management briefing translates the analytical results into six business insights and recommended actions.
 
-![Business Insights](03_Screenshots/03_Business_Insights.png)
+![Business Insights](Business%20Insights.png)
 
 ## Key findings and recommendations
 
