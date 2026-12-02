@@ -138,3 +138,9 @@ Retail-Sales-Profitability-Analysis/
 ## Conclusion
 
 The analysis highlights the importance of profitable growth rather than revenue growth alone. Product profitability, effective discount policies, regional opportunities and customer retention should be considered together when making retail business decisions.
+
+
+## Project Files
+
+- [Download Power BI Dashboard (.pbix)](Retail_Sales_and_Profitability_Analysis.pbix)
+- [Download Dashboard Report (.pdf)](Retail_Sales_and_Profitability_Analysis.pdf)
